@@ -6,7 +6,7 @@ export default function HighlightedProjects() {
   return (
     <section
    className="
-    relative bg-white mt-[720px] md:mt-80
+    relative bg-white mt-[100px] md:mt-12
   py-12 px-4
   "
 >
